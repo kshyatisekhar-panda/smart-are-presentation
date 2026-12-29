@@ -1,0 +1,17 @@
+/* Shows one 1920 by 1080 slide at a time, scaled to the window. */
+body { margin: 0; background: #033a51; overflow: hidden; }
+#deck { position: fixed; left: 50%; top: 50%; width: 1920px; height: 1080px; margin: -540px 0 0 -960px; }
+section { display: none; position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; }
+section.current { display: block; }
+nav { position: fixed; right: 16px; bottom: 12px; display: flex; align-items: center; gap: 10px; padding: 6px 10px; border-radius: 12px; background: #033a51; color: #fff; font: 14px 'Source Sans 3', Arial, sans-serif; opacity: 0; transition: opacity 0.2s; }
+nav:hover, nav:focus-within, .moving nav { opacity: 1; }
+nav button { border: 1px solid #ffffff80; border-radius: 8px; background: none; color: inherit; font: inherit; padding: 6px 12px; cursor: pointer; }
+nav button:disabled { opacity: 0.4; cursor: default; }
+@media (hover: none) { nav { opacity: 1; } }
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  body { overflow: visible; }
+  #deck { position: static; margin: 0; height: auto; transform: none !important; }
+  section { display: block; position: relative; break-after: page; print-color-adjust: exact; }
+  nav { display: none; }
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Åre: see the peak coming</title>
+<meta name="description" content="A crowd forecast for Åre, built at the Smart Åre Hackathon.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&family=Source+Sans+3:wght@400..700&display=swap">
+<link rel="stylesheet" href="slides.css">
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<main id="deck">
+<section id="cover" class="petrol">
+<svg aria-hidden="true" width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0;width:1920px;height:1080px">
+<polygon points="860,1080 1330,300 1480,560 1560,470 1920,1000 1920,1080" fill="#2A6D89"/>
+<polygon points="1330,300 1480,560 1390,520 1330,600 1250,520 1190,535" fill="#D9E8EE"/>
+<polygon points="1250,1080 1700,420 1920,740 1920,1080" fill="#1C607D"/>
+<polygon points="1700,420 1810,580 1730,560 1680,620 1605,560" fill="#A9C6D2"/>
+<polygon points="560,1080 930,720 1130,900 1330,1080" fill="#0B5473"/>
+<polygon points="0,1080 0,930 700,880 1920,940 1920,1080" fill="#F9F2E5"/>
+</svg>
+<div class="stack" style="position:absolute;left:128px;top:150px;width:1050px">
+<p class="lead gold" style="font-weight:600">December 2026 and January 2027, House Be, Åre</p>
+<h1>Smart Åre Hackathon</h1>
+<p class="lead" style="width:820px">Our project: a crowd forecast that helps all of Åre see the peak coming</p>
+<p class="small">Deepika Bhambhani, Vijay and Kshyatisekhar Panda</p>
+<p class="small"><a href="https://2hero.dev/hackathons/smart-are-hackathon" style="color:#E3B27A">2hero.dev/hackathons/smart-are-hackathon</a></p>
+</div>
+<img src="images/are-kommun.png" alt="Åre kommun logo" width="266" height="140" style="position:absolute;left:1526px;top:72px;width:266px;height:140px;object-fit:contain">
+<div style="position:absolute;left:128px;top:968px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:28px;color:#212121">Organiser: <b>2Hero</b></p>
+<p style="font-size:28px;color:#212121">Challenges: <b>Åre kommun</b> and <b>SkiStar</b></p>
+<p style="font-size:28px;color:#212121">AI partner: <b>Berget AI</b></p>
+<p style="font-size:28px;color:#212121">Place: <b>House Be</b></p>
+</div>
+</section>
+<section id="user" class="roomy cream">
+<p class="tag">1A. Who we help</p>
+<h2 style="margin-top:12px">The restaurant manager in Åre</h2>
+<div class="cols" style="margin-top:44px">
+<div class="card">
+<h3>Decides today, for tomorrow</h3>
+<ul class="list"><li>How many staff to call in</li><li>How much food to prepare</li><li>If the restaurant should open at all</li></ul>
+</div>
+<div class="card" style="background:#054D6B;box-shadow:none">
+<p class="tag" style="color:#E3B27A">The question they cannot answer today</p>
+<p style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:46px;line-height:1.25;color:#FBFBF9">“If the lifts stop tomorrow, will my guests still come?”</p>
+</div>
+</div>
+<p style="margin-top:48px;width:1664px;font-size:36px">Åre kommun’s High-season planning card is for “businesses that staff and stock for the peak”. Residents and visitors use the same forecast to find the calm hours.</p>
+</section>
+<section id="goal" class="petrol">
+<p class="tag">1B. The goal we help them reach</p>
+<p class="quote" style="margin-top:20px;width:1664px;font-size:76px">Have the right staff and food<br>ready the day before</p>
+<h3 style="color:#E3B27A;margin-top:64px;font-size:40px">Why it is critical</h3>
+<div class="three" style="margin-top:28px">
+<div class="card dark"><h3>For the restaurant</h3><p>Too much means wasted food and wages. Too little means guests who leave. A lost day in the high season does not come back.</p></div>
+<div class="card dark"><h3>For the guests</h3><p>When lifts stop, people still need lunch. In our example storm, 424 of 931 guests must find another place.</p></div>
+<div class="card dark"><h3>For Åre</h3><p>Åre kommun wants visitors to be better supported in the high season. That needs one shared picture of the peak.</p></div>
+</div>
+</section>
+<section id="demo-visitor">
+<div class="stack" style="position:absolute;left:128px;top:168px;width:500px;gap:32px">
+<p class="tag">Demo, part 1</p>
+<h2>A weather forecast for crowds</h2>
+<p>Choose who you are and a day. The answer comes first, in plain words.</p>
+<p>The next 7 days show how busy it gets compared with a normal weekend day.</p>
+<p>Lift status comes from SkiStar.</p>
+</div>
+<img class="shot" src="images/visitor.png" alt="The app for a visitor, with the answer for the chosen day and the next 7 days" width="1108" height="777" style="position:absolute;left:700px;top:152px;width:1108px;height:777px">
+</section>
+<section id="demo-storm" class="cream">
+<p class="tag">Demo, part 2</p>
+<h2 style="margin-top:12px">What if a storm stops the lifts?</h2>
+<p style="margin-top:20px">Two mountain restaurants lose their guests. In the village, 81 more guests come than there are seats.</p>
+<img class="shot" src="images/storm.png" alt="Staff and stock for lunch in a storm: 507 lunch guests instead of 931, 424 guests who need another place, and advice for each restaurant" width="1527" height="640" style="position:absolute;left:128px;top:328px;width:1527px;height:640px">
+<p class="small" style="position:absolute;left:128px;top:992px;width:1664px">Five example restaurants. The storm is a what-if button, not a forecast.</p>
+</section>
+<section id="impact" class="cream">
+<h2>What changes for the manager</h2>
+<div class="cols" style="margin-top:44px">
+<div class="card" style="gap:16px"><p class="tag">Today</p><h3>Finds out in the morning</h3><p>The lifts are closed, the food is ready and the staff are there.</p></div>
+<div class="card" style="gap:16px;background:#054D6B"><p class="tag" style="color:#E3B27A">With our app</p><h3 style="color:#FBFBF9">Knows the day before</h3><p style="color:#F9F2E5">Sees the wind risk, the expected guests and what to do about it.</p></div>
+</div>
+<h3 style="margin-top:56px">One storm day in our example</h3>
+<div class="three" style="margin-top:24px">
+<div class="stack" style="gap:8px"><p class="big" style="font-size:88px">432</p><p>mountain lunches not prepared for guests who cannot come</p></div>
+<div class="stack" style="gap:8px"><p class="big" style="font-size:88px">13</p><p>staff who can work somewhere else that day</p></div>
+<div class="stack" style="gap:8px"><p class="big" style="font-size:88px">34,008 kr</p><p>saved or earned across five restaurants</p></div>
+</div>
+<p class="small" style="margin-top:36px;width:1664px">Calculated with example restaurants. Not yet tested with a real one.</p>
+</section>
+<section id="how">
+<h2>How it works</h2>
+<div class="three">
+<div class="card tint"><p class="tag">1. What we read</p><h3>Open information</h3>
+<ul class="list"><li>Lift status and wind from SkiStar</li><li>Wind forecast from SMHI</li><li>The calendar, with holidays and weekends</li></ul></div>
+<div class="card tint"><p class="tag">2. What we work out</p><h3>Clear rules</h3>
+<ul class="list"><li>Which lifts may stop in the wind</li><li>How busy each hour gets</li><li>Where lunch guests go when a lift stops</li></ul></div>
+<div class="card tint"><p class="tag">3. What you get</p><h3>One answer for you</h3>
+<ul class="list"><li>Visitors: the calm hours</li><li>Residents: when to go out</li><li>Businesses: staff and stock for lunch</li></ul></div>
+</div>
+<p class="lead" style="margin-top:56px;width:1664px"><b>Real data already corrected us.</b> On 29 December, SkiStar closed Gondolen because of the wind. Our rule had missed it, so we lowered the limit from 18 to 14 m/s the same day.</p>
+</section>
+<section id="real" class="roomy">
+<h2>What is real and what is a guess</h2>
+<div class="cols">
+<div class="card tint"><h3>Real today</h3>
+<ul class="list"><li>Lift status and wind from SkiStar</li><li>Wind forecast from SMHI</li><li>Dates, weekends and holidays</li><li>A working app</li></ul></div>
+<div class="card" style="background:#F9F2E5;box-shadow:none"><h3>Our guess for now</h3>
+<ul class="list"><li>How many visitors come on a holiday</li><li>Guests and seats in the five example restaurants</li><li>Routes and travel times</li><li>The wind limit for each lift</li></ul></div>
+</div>
+<p class="lead" style="margin-top:56px;width:1664px">The app shows its guesses. Real visitor numbers from Åre would replace them.</p>
+</section>
+<section id="next" class="roomy petrol">
+<h2>What comes next</h2>
+<div class="three">
+<div class="card dark"><p class="tag">Needs Åre and its businesses</p><h3>Real visitor numbers</h3><p>Bookings or guest counts, so the forecast rests on facts.</p></div>
+<div class="card dark"><p class="tag">Needs SkiStar</p><h3>Buses and shared taxis</h3><p>Ski bus timetables and taxi pooling, for a way home without a car.</p></div>
+<div class="card dark"><p class="tag">Needs Trafikverket</p><h3>Train arrivals</h3><p>Arrivals and delays, to see when many guests come at once.</p></div>
+</div>
+<p class="quote" style="margin-top:88px;font-size:64px">Solve it for Åre, solve it for the world!</p>
+<p class="small" style="margin-top:28px">Deepika Bhambhani, Vijay and Kshyatisekhar Panda. Thank you to 2Hero, Åre kommun, SkiStar, Berget AI and House Be.</p>
+<img src="images/are-kommun.png" alt="Åre kommun logo" width="266" height="140" style="position:absolute;left:1526px;top:850px;width:266px;height:140px;object-fit:contain">
+</section>
+</main>
+<nav aria-label="Slides">
+<button id="back" type="button">Back</button>
+<span id="count" role="status"></span>
+<button id="forward" type="button">Next</button>
+</nav>
+<script src="deck.js"></script>
+</body>
+</html>

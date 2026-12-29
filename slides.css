@@ -1,0 +1,37 @@
+section { padding: 112px 128px; font-family: 'Source Sans 3', Arial, sans-serif; color: #212121; background: #FBFBF9; box-sizing: border-box; }
+section.petrol { background: #054D6B; color: #F9F2E5; }
+section.cream { background: #F9F2E5; }
+h1, h2, h3 { font-family: 'Montserrat', Arial, sans-serif; margin: 0; }
+h1 { font-size: 120px; line-height: 1.05; font-weight: 800; letter-spacing: -2px; }
+h2 { font-size: 64px; line-height: 1.12; font-weight: 800; letter-spacing: -1px; color: #054D6B; }
+.petrol h2 { color: #FBFBF9; }
+h3 { font-size: 36px; line-height: 1.2; font-weight: 700; color: #054D6B; }
+p { font-size: 32px; line-height: 1.4; margin: 0; }
+.lead { font-size: 40px; line-height: 1.35; }
+.small { font-size: 26px; line-height: 1.4; color: #55636B; }
+.petrol .small { color: #C9DCE4; }
+.gold { color: #E3B27A; }
+.stack { display: flex; flex-direction: column; gap: 24px; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 56px; }
+.card { background: #FBFBF9; border-radius: 24px; padding: 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 8px 32px #05334814; }
+.shot { border-radius: 20px; box-shadow: 0 12px 48px #05334833; object-fit: contain; }
+.tag { font-size: 26px; line-height: 1.4; font-weight: 700; color: #8A5520; }
+.petrol .tag { color: #E3B27A; }
+.quote { font-family: 'Montserrat', Arial, sans-serif; font-size: 88px; line-height: 1.12; font-weight: 800; letter-spacing: -1.5px; color: #FBFBF9; }
+.three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin-top: 56px; }
+.tint { background: #E6F0F4; box-shadow: none; }
+.big { font-family: 'Montserrat', Arial, sans-serif; font-size: 120px; line-height: 1; font-weight: 800; color: #054D6B; }
+.dark { background: #033A51; box-shadow: none; }
+.dark h3 { color: #FBFBF9; }
+.dark p { color: #E6F0F4; }
+.dark .tag { color: #E3B27A; }
+.list { font-size: 32px; line-height: 1.35; margin: 0; padding-left: 36px; }
+.list li { margin-bottom: 14px; }
+.roomy h2 { font-size: 76px; }
+.roomy .card { padding: 56px; gap: 24px; }
+.roomy .card p, .roomy .list { font-size: 38px; }
+.roomy .card h3 { font-size: 46px; }
+.roomy .card .tag, .roomy .card .small { font-size: 28px; }
+.roomy .card .big { font-size: 136px; }
+.roomy .lead { font-size: 44px; }
+.roomy .list li { margin-bottom: 20px; }
