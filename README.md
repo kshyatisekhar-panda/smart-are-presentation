@@ -6,4 +6,4 @@ See them at https://kshyatisekhar-panda.github.io/smart-are-presentation/
 
 Use the arrow keys, swipe, or press F for full screen. Print the page to get a PDF.
 
-Made by Deepika Bhambhani, Vijay and Kshyatisekhar Panda. This is a hackathon project, not an official Åre kommun website.
+Made by Deepika Bhambhani, Vijay Kumar Uba and Kshyatisekhar Panda. This is a hackathon project, not an official Åre kommun website.
